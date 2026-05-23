@@ -1,0 +1,157 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F6FAF6">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="260dp"
+            android:background="@drawable/header_green"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="24dp">
+
+            <ImageView
+                android:id="@+id/imgLogo"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/image_lulu"
+                android:contentDescription="App Logo"
+                android:scaleType="fitCenter"
+                android:layout_marginBottom="20dp" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Food Product Manager"
+                android:textColor="#FFFFFF"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:layout_marginTop="16dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Manage near-expiry food items"
+                android:textColor="#E7F8EA"
+                android:textSize="14sp"
+                android:layout_marginTop="6dp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/white_card"
+            android:layout_margin="18dp"
+            android:padding="20dp"
+            android:elevation="6dp">
+
+            <EditText
+                android:id="@+id/edtProductName"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:hint="Product Name"
+                android:background="#F7F7F7"
+                android:padding="14dp"
+                android:layout_marginBottom="12dp" />
+
+            <EditText
+                android:id="@+id/edtExpiryDate"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:hint="Expiry Date"
+                android:background="#F7F7F7"
+                android:padding="14dp"
+                android:layout_marginBottom="12dp" />
+
+            <EditText
+                android:id="@+id/edtPrice"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:hint="Original Price"
+                android:inputType="numberDecimal"
+                android:background="#F7F7F7"
+                android:padding="14dp"
+                android:layout_marginBottom="12dp" />
+
+            <EditText
+                android:id="@+id/edtDiscount"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:hint="Discount Percentage"
+                android:inputType="numberDecimal"
+                android:background="#F7F7F7"
+                android:padding="14dp"
+                android:layout_marginBottom="12dp" />
+
+            <EditText
+                android:id="@+id/edtQuantity"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:hint="Quantity"
+                android:inputType="number"
+                android:background="#F7F7F7"
+                android:padding="14dp"
+                android:layout_marginBottom="18dp" />
+
+            <Button
+                android:id="@+id/btnCalculate"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:text="Calculate Discount"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:backgroundTint="#7B1FA2" />
+
+            <Button
+                android:id="@+id/btnInsert"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:text="Insert Product"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:backgroundTint="#2E7D32"
+                android:layout_marginTop="10dp" />
+
+            <Button
+                android:id="@+id/btnUpdate"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:text="Update Product"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:backgroundTint="#1565C0"
+                android:layout_marginTop="10dp" />
+
+            <Button
+                android:id="@+id/btnDelete"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:text="Delete Product"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:backgroundTint="#C62828"
+                android:layout_marginTop="10dp" />
+
+            <Button
+                android:id="@+id/btnReset"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:text="Reset Fields"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:backgroundTint="#EF6C00"
+                android:layout_marginTop="10dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
